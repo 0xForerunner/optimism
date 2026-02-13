@@ -299,81 +299,83 @@ op-alloy-rpc-types-engine = { version = "0.23.1", path = "op-alloy/crates/rpc-ty
 op-alloy-rpc-jsonrpsee = { version = "0.23.1", path = "op-alloy/crates/rpc-jsonrpsee", default-features = false }
 
 # ==================== ALLOY-OP-EVM / ALLOY-OP-HARDFORKS ====================
-alloy-op-evm = { version = "0.26.3", path = "alloy-op-evm/", default-features = false }
-alloy-op-hardforks = { version = "0.4.7", path = "alloy-op-hardforks/", default-features = false }
+# alloy-op-evm = { version = "0.26.3", path = "alloy-op-evm/", default-features = false }
+alloy-op-evm = { git = "https://github.com/0xforerunner/evm", rev = "0833666" }
+alloy-op-hardforks = { version = "0.4.7", default-features = false }
+# alloy-op-hardforks = { version = "0.4.7", path = "alloy-op-hardforks/", default-features = false }
 
 # ==================== RETH CRATES (from git rev b3d532ce / main) ====================
-reth = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-basic-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-chain-state = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-chainspec = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-cli = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-cli-commands = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-cli-runner = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-cli-util = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-codecs = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-consensus-common = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-db = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-db-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-db-common = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-downloaders = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-e2e-test-utils = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-engine-local = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-engine-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-errors = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-eth-wire = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-ethereum-cli = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-ethereum-consensus = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-ethereum-forks = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-ethereum-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-evm = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-evm-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-exex = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-execution-errors = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-execution-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-fs-util = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-network = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-network-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-network-peers = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-node-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-node-builder = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-node-core = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-node-ethereum = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-node-events = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-node-metrics = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-payload-builder = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-payload-builder-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-payload-primitives = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-payload-util = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-payload-validator = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-primitives-traits = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-provider = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-prune = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-prune-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-revm = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-rpc = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-rpc-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-rpc-builder = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-rpc-engine-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-rpc-eth-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-rpc-eth-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-rpc-server-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-stages = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-stages-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-static-file = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-static-file-types = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-storage-api = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-storage-errors = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-tasks = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-tracing = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-transaction-pool = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-trie = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-trie-common = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
-reth-trie-db = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce" }
-reth-zstd-compressors = { git = "https://github.com/paradigmxyz/reth", rev = "b3d532ce", default-features = false }
+reth = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-basic-payload-builder = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-chain-state = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-chainspec = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-cli = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-cli-commands = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-cli-runner = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-cli-util = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-codecs = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-consensus = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-consensus-common = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-db = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-db-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-db-common = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-downloaders = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-e2e-test-utils = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-engine-local = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-engine-primitives = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-errors = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-eth-wire = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-ethereum = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-ethereum-cli = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-ethereum-consensus = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-ethereum-forks = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-ethereum-primitives = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-evm = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-evm-ethereum = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-exex = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-execution-errors = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-execution-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-fs-util = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-metrics = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-network = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-network-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-network-peers = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-node-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-node-builder = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-node-core = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-node-ethereum = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-node-events = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-node-metrics = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-payload-builder = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-payload-builder-primitives = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-payload-primitives = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-payload-util = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-payload-validator = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-primitives-traits = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-provider = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-prune = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-prune-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-revm = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-rpc = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-rpc-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-rpc-builder = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-rpc-engine-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-rpc-eth-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-rpc-eth-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-rpc-server-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-stages = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-stages-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-static-file = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-static-file-types = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-storage-api = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-storage-errors = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-tasks = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-tracing = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-transaction-pool = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-trie = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-trie-common = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
+reth-trie-db = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f" }
+reth-zstd-compressors = { git = "https://github.com/worldcoin/reth", rev = "15d0a8f", default-features = false }
 
 # ==================== REVM (latest: op-reth versions) ====================
 revm = { version = "34.0.0", default-features = false }
@@ -391,7 +393,8 @@ alloy-chains = { version = "0.2.30", default-features = false }
 alloy-dyn-abi = "1.5.4"
 alloy-eip2124 = { version = "0.2.0", default-features = false }
 alloy-eip7928 = { version = "0.3.2", default-features = false }
-alloy-evm = { version = "0.27.0", default-features = false }
+# alloy-evm = { version = "0.27.0", default-features = false }
+alloy-evm = { git = "https://github.com/0xforerunner/evm", rev = "0833666" }
 alloy-primitives = { version = "1.5.4", default-features = false, features = [
   "map-foldhash",
 ] }
@@ -662,5 +665,6 @@ op-alloy-network = { path = "op-alloy/crates/network" }
 op-alloy-rpc-types = { path = "op-alloy/crates/rpc-types" }
 # Duplicated by: alloy-evm (crates.io)
 op-alloy = { path = "op-alloy/crates/op-alloy" }
-# Duplicated by: alloy-evm (crates.io)
-alloy-op-hardforks = { path = "alloy-op-hardforks/" }
+# Remove when merged
+alloy-evm = { git = "https://github.com/0xforerunner/evm", rev = "0833666" }
+alloy-op-evm = { git = "https://github.com/0xforerunner/evm", rev = "0833666" }
