@@ -13,13 +13,13 @@ categories = ["cryptography", "cryptography::cryptocurrencies"]
 resolver = "2"
 members = [
   # Kona
-  "kona/bin/*",
-  "kona/crates/proof/*",
-  "kona/crates/node/*",
-  "kona/crates/protocol/*",
-  "kona/crates/providers/*",
-  "kona/crates/utilities/*",
-  "kona/examples/*",
+  # "kona/bin/*",
+  # "kona/crates/proof/*",
+  # "kona/crates/node/*",
+  # "kona/crates/protocol/*",
+  # "kona/crates/providers/*",
+  # "kona/crates/utilities/*",
+  # "kona/examples/*",
 
   # Op-Alloy
   "op-alloy/crates/*",
@@ -51,9 +51,9 @@ members = [
   "alloy-op-hardforks/",
 ]
 default-members = [
-  "kona/bin/host",
-  "kona/bin/client",
-  "kona/bin/node",
+  # "kona/bin/host",
+  # "kona/bin/client",
+  # "kona/bin/node",
   "op-reth/bin/",
 ]
 
@@ -296,8 +296,8 @@ op-alloy-rpc-jsonrpsee = { version = "0.23.1", path = "op-alloy/crates/rpc-jsonr
 # ==================== ALLOY-OP-EVM / ALLOY-OP-HARDFORKS ====================
 # alloy-op-evm = { version = "0.26.3", path = "alloy-op-evm/", default-features = false }
 alloy-op-evm = { git = "https://github.com/0xforerunner/evm", rev = "f9a7b1250" }
-# alloy-op-hardforks = { version = "0.4.7", default-features = false }
-alloy-op-hardforks = { version = "0.4.7", path = "alloy-op-hardforks/", default-features = false }
+alloy-op-hardforks = { version = "0.4.7", default-features = false }
+# alloy-op-hardforks = { version = "0.4.7", path = "alloy-op-hardforks/", default-features = false }
 
 # ==================== RETH CRATES (v1.11.3) ====================
 reth = { git = "https://github.com/worldcoin/reth", rev = "cc90b94" }
@@ -390,7 +390,7 @@ alloy-dyn-abi = "1.5.6"
 alloy-eip2124 = { version = "0.2.0", default-features = false }
 alloy-eip7928 = { version = "0.3.2", default-features = false }
 # alloy-evm = { version = "0.27.0", default-features = false }
-alloy-evm = { git = "https://github.com/0xforerunner/evm", rev = "0833666" }
+alloy-evm = { git = "https://github.com/0xforerunner/evm", rev = "f9a7b1250" }
 alloy-primitives = { version = "1.5.6", default-features = false, features = [
   "map-foldhash",
 ] }

@@ -31,6 +31,7 @@ use reth_storage_api::{
     noop::NoopProvider,
 };
 use std::{
+    borrow::Cow,
     sync::Arc,
     time::{Duration, Instant},
 };
@@ -356,7 +357,7 @@ where
                     parent_header,
                     block_transactions,
                     &execution_result,
-                    &bundle,
+                    Cow::Borrowed(&bundle),
                     &state_provider,
                     state_root,
                 ))
@@ -389,8 +390,8 @@ where
         };
 
         // Update transaction cache if provided (only in canonical mode)
-        if let Some(cache) = tx_cache &&
-            is_canonical
+        if let Some(cache) = tx_cache
+            && is_canonical
         {
             cache.update_with_execution_meta_for_parent(
                 args.base.block_number,
@@ -690,8 +691,8 @@ mod tests {
         assert_eq!(receipts.len(), 3);
         assert_eq!(receipts[0].as_receipt().cumulative_gas_used, expected_tampered_gas);
         assert!(
-            receipts[2].as_receipt().cumulative_gas_used >
-                receipts[1].as_receipt().cumulative_gas_used
+            receipts[2].as_receipt().cumulative_gas_used
+                > receipts[1].as_receipt().cumulative_gas_used
         );
     }
 }
